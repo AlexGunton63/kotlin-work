@@ -2,7 +2,7 @@
 // BankAccount class
 //./kotlin test
 package comp2850.banking
-
+"""
 abstract class BankAccount(val holder: String) {
     init {
         require(holder.isNotBlank()) { "Account holder must not be blank" }
@@ -20,6 +20,7 @@ abstract class BankAccount(val holder: String) {
 
     abstract fun withdraw(amount: Int)
 }
+"""
 class StudentAccount(holder : String, overdraft : Int = 0) : BankAccount(holder){
 
     var overdraft: Int = 0
